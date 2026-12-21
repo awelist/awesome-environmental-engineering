@@ -64,6 +64,8 @@
 - **[PVWatts](https://pvwatts.nrel.gov/)** - A tool for estimating solar energy production.
 - **[EnergyPlus](https://energyplus.net/)** - A software for modeling energy consumption in buildings.
 
+- **[HomeCostCalcPro](https://homecostcalcpro.com)** - Free insulation, HVAC and home material calculators for estimating quantities and costs while reducing overbuying and waste.
+
 ## Climate Change Mitigation
 
 - **[CLIMADA](https://climada.org/)** - A tool for assessing climate adaptation and disaster risk reduction.
