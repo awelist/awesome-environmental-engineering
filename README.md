@@ -63,6 +63,7 @@
 - **[SAM (System Advisor Model)](https://sam.nrel.gov/)** - A model for simulating renewable energy projects.
 - **[PVWatts](https://pvwatts.nrel.gov/)** - A tool for estimating solar energy production.
 - **[EnergyPlus](https://energyplus.net/)** - A software for modeling energy consumption in buildings.
+- **[HomeCostCalcPro](https://homecostcalcpro.com)** - Free browser-based calculators for estimating home insulation, HVAC, window, roofing, and other energy-related project material quantities and costs, with editable prices and no account required.
 
 ## Climate Change Mitigation
 
